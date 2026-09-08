@@ -4,7 +4,7 @@
 ![AI/ML](https://img.shields.io/badge/AI%2FML-Object%20Detection-orange)
 ![Computer Vision](https://img.shields.io/badge/Computer%20Vision-OpenCV-green?logo=opencv)
 ![YOLO](https://img.shields.io/badge/YOLO-Object%20Detection-red)
-![License](https://img.shields.io/badge/License-MIT-yellow)
+
 
 ## 📌 Project Overview
 
