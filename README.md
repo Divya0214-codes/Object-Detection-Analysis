@@ -166,6 +166,10 @@ A typical detection result can contain:
 
 > The actual results depend on the input image/video and the trained model.
 
+<img width="1727" height="606" alt="image" src="https://github.com/user-attachments/assets/4a3eaf13-338e-427f-b300-7ce53b6552d2" />
+![Uploading image.png…]()
+
+
 ---
 
 ## 📈 Analysis Performed
